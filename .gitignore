@@ -1,0 +1,48 @@
+# Build outputs
+bin/
+obj/
+[Pp]ublish/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDEs and Editors
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.suo.tmp
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.suo.tmp
+.ionide/
+.history/
+*.sln.DotSettings.user
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Local configuration files
+appsettings.Development.json
+*.local.json
+
+# Logs
+*.log
+logs/
+
+# Tools
+.fake/
+.paket/
+.fable/
